@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MoneyTracker</string>
+    <string name="title_transaction_form">Registro de Movimiento</string>
+    <string name="label_transaction_type">Tipo de Movimiento:</string>
+    <string name="radio_expense">Gasto</string>
+    <string name="radio_income">Ingreso</string>
+    <string name="label_amount">Monto:</string>
+    <string name="hint_amount">0.00</string>
+    <string name="label_category">Categoría:</string>
+    <string name="label_description">Descripción (Opcional):</string>
+    <string name="hint_description">Ej: Café de la mañana</string>
+    <string name="label_date">Fecha:</string>
+    <string name="hint_date">DD/MM/AAAA</string>
+    <string name="label_payment_method">Método de Pago:</string>
+    <string name="button_save_transaction">GUARDAR TRANSACCIÓN</string>
+    <string name="button_convert_currency">CONVERTIR MONEDA (API)</string>
+    <string name="content_description_add_transaction">Añadir nueva transacción</string>
+</resources>
